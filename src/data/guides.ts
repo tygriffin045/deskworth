@@ -2,6 +2,82 @@ import type { Guide } from "./types";
 
 export const guides: Guide[] = [
   {
+    slug: "best-office-chair-for-home-office",
+    title: "Best Office Chair for a Home Office",
+    metaTitle: "Best Office Chair for a Home Office (2026)",
+    metaDescription:
+      "Branch Ergonomic Chair Pro vs ELABEST X100, NEO CHAIR and Marsail: which mesh office chair fits long workdays, a tight budget or larger sitters.",
+    description:
+      "The chair is where you spend most of the workday, so it pays to pick one that adjusts to you. Here are four mesh office chairs from our verified Top 10, from a budget high-back chair to premium picks with detailed lumbar adjustment.",
+    readingTime: "6 min read",
+    publishedAt: "2026-12-14",
+    productSlugs: [
+      "branch-ergonomic-chair-pro",
+      "elabest-x100-ergonomic-mesh-office-chair",
+      "neo-chair-office-desk-chair-high",
+      "marsail-ergonomic-office-chair-office-desk",
+    ],
+    picks: [
+      {
+        productSlug: "branch-ergonomic-chair-pro",
+        award: "Best overall",
+        quickNote: "Breathable mesh, adjustable lumbar and multi-way armrests for full workdays.",
+        verdict:
+          "The Branch Ergonomic Chair Pro is our Best pick for office chairs. It is built for full workdays, with a breathable mesh back, adjustable lumbar for different torso lengths, and multi-way armrests that tuck under many desks. The seat may feel firmer than plush executive chairs, and headrest availability depends on configuration.",
+        pros: ["Adjustable lumbar for different torso lengths", "Multi-way armrests that tuck under many desks", "Mesh back stays cooler than thick foam", "Designed for long seated work sessions"],
+        cons: ["Premium price vs basic task chairs", "Seat may feel firmer than plush executive chairs", "Headrest availability depends on configuration"],
+        bestFor: "Anyone who sits most of the day and wants premium adjustability without a four-figure classic chair.",
+      },
+      {
+        productSlug: "elabest-x100-ergonomic-mesh-office-chair",
+        award: "Best premium, with footrest",
+        quickNote: "3D lumbar, 5D flip-up arms, three-stage recline and an 18 inch pull-out footrest.",
+        verdict:
+          "The ELABEST X100 is our Premium pick for office chairs. Its spring-loaded 3D lumbar adjusts in depth and height, the 5D armrests flip up, and a three-stage recline pairs with an 18 inch pull-out footrest for breaks. A wide 3D mesh headrest rounds it out. It is heavy at 43 lb, and the many adjustment points take time to dial in.",
+        pros: ["Spring-loaded 3D lumbar support that adjusts in depth and height", "5D flip-up armrests with EVA foam padding", "Three-stage recline with an 18 inch pull-out footrest", "Wide 3D mesh headrest"],
+        cons: ["Heavy at 43 lb", "Lots of adjustment points take time to dial in"],
+        bestFor: "Long-hours sitters who want detailed lumbar adjustment and a footrest for breaks.",
+      },
+      {
+        productSlug: "neo-chair-office-desk-chair-high",
+        award: "Best value",
+        quickNote: "High-back mesh with adjustable lumbar, a waterfall seat edge and flip-up armrests.",
+        verdict:
+          "The NEO CHAIR high-back mesh chair is our Value pick for office chairs. It covers the basics that matter on a budget: a breathable mesh back with adjustable lumbar, a waterfall seat edge that eases pressure behind the knees, and armrests that flip up so the chair tucks under a desk. It has fewer adjustments than mid-range ergonomic chairs.",
+        pros: ["Breathable mesh back with adjustable lumbar", "Waterfall seat edge eases pressure behind the knees", "Flip-up armrests tuck under a desk"],
+        cons: ["Amazon rating (4.1 out of 5 when we checked) trails most picks in this category", "Fewer adjustments than mid-range ergonomic chairs"],
+        bestFor: "Budget desks that need lumbar support and armrests that clear the desk.",
+      },
+      {
+        productSlug: "marsail-ergonomic-office-chair-office-desk",
+        award: "Best for larger sitters",
+        quickNote: "2D headrest, 90 to 120 degree recline and a 330 lb rating.",
+        verdict:
+          "The Marsail ergonomic chair adds a 2D headrest and a backrest that reclines from 90 to 120 degrees. Its lumbar support adjusts about 1.2 in forward and back and 2.2 in up and down, the mesh back helps airflow, and the 3.14 inch high-density seat foam is rated for 330 lb. When we checked on Oct 3, 2026, it was #2 on Amazon's Best Sellers list for Home Office Desk Chairs. It is heavy at 30.4 lb.",
+        pros: ["2D headrest and 90 to 120 degree recline", "Lumbar support adjusts about 1.2 in forward/back and 2.2 in up/down", "Mesh back for airflow", "3.14 inch high-density seat foam, rated for 330 lb"],
+        cons: ["Heavy at 30.4 lb", "Amazon rating (4.2 out of 5 when we checked) trails most picks in this category"],
+        bestFor: "Larger sitters who want a headrest, recline, and a 330 lb rating at a mid price.",
+      },
+    ],
+    criteria: [
+      { heading: "Lumbar adjustment", body: "Adjustable lumbar lets the chair match your lower back. The Branch, NEO CHAIR and Marsail list adjustable lumbar, and the ELABEST X100 has spring-loaded 3D lumbar that adjusts in depth and height." },
+      { heading: "Armrests and your desk", body: "Armrests that tuck under the desk let you sit close without bumping it. The Branch has multi-way armrests that tuck under many desks, and the NEO CHAIR and ELABEST X100 have flip-up armrests." },
+      { heading: "Mesh vs padding", body: "Mesh backs help with heat on long days. Padded and faux leather chairs can run warmer, which matters in a warm room." },
+      { heading: "Size and weight rating", body: "Check the seat size and weight rating against your build. The Marsail is rated for 330 lb; confirm the exact rating for any chair on the Amazon listing." },
+    ],
+    sections: [
+      { heading: "How to choose", body: "Most full workdays: Branch Ergonomic Chair Pro. Detailed lumbar adjustment and a footrest: ELABEST X100. Tight budget: NEO CHAIR high-back mesh. Larger sitters who want a headrest and recline: Marsail. Confirm the adjustment package, configuration and return policy on the Amazon listing before you buy." },
+    ],
+    faqs: [
+      { question: "Is a mesh office chair better for long workdays?", answer: "Mesh backs stay cooler than thick foam, which helps on long days in warm rooms. The seat feel is personal: mesh can feel firmer than foam." },
+      { question: "Which office chair here is the best value?", answer: "The NEO CHAIR high-back mesh chair is our Value pick, with adjustable lumbar, a waterfall seat edge and flip-up armrests." },
+      { question: "Do I need a headrest?", answer: "A headrest helps if you lean back often. The ELABEST X100 has a wide 3D mesh headrest and the Marsail has a 2D headrest; on the Branch, headrest availability depends on configuration." },
+    ],
+    relatedGuideSlugs: ["ergonomic-home-office-starter-kit", "best-footrest-for-short-people"],
+    relatedLinks: [{ href: "/categories/office-chairs", label: "Office chairs Top 10" }],
+  },
+
+  {
     slug: "best-webcam-for-working-from-home",
     title: "Best Webcams for Working From Home",
     metaTitle: "Best Webcams for Working From Home (2026)",
